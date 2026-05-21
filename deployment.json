@@ -1,6 +1,6 @@
 {
-  "active_environment": "blue",
-  "last_deployed": "2026-05-21T09:46:10Z",
+  "active_environment": "green",
+  "last_deployed": "2026-05-21T09:48:19Z",
   "deployed_by": "francevanmaanen-oss",
   "version": "2.0.0",
   "history": [
@@ -21,6 +21,13 @@
       "version": "2.0.0",
       "timestamp": "2026-05-21T09:46:10Z",
       "action": "deploy-switch"
+    },
+    {
+      "environment": "green",
+      "version": "2.0.0",
+      "timestamp": "2026-05-21T09:48:19Z",
+      "action": "rollback",
+      "reason": "Testing rollback procedure"
     }
   ]
 }
